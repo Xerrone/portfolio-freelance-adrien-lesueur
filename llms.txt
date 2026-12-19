@@ -102,3 +102,15 @@ Oui. Audit de l'existant, plan d'évolution chiffré, optimisations ciblées.
 
 - Page principale : https://xerrone.github.io/portfolio-freelance-adrien-lesueur/
 - Sitemap : https://xerrone.github.io/portfolio-freelance-adrien-lesueur/sitemap.xml
+- Services : https://xerrone.github.io/portfolio-freelance-adrien-lesueur/services/
+  - https://xerrone.github.io/portfolio-freelance-adrien-lesueur/services/implementation-zoho-crm/
+  - https://xerrone.github.io/portfolio-freelance-adrien-lesueur/services/deploiement-zoho-one/
+  - https://xerrone.github.io/portfolio-freelance-adrien-lesueur/services/automatisation-processus-zoho/
+  - https://xerrone.github.io/portfolio-freelance-adrien-lesueur/services/formation-support-zoho/
+- Études de cas : https://xerrone.github.io/portfolio-freelance-adrien-lesueur/etudes-de-cas/
+  - https://xerrone.github.io/portfolio-freelance-adrien-lesueur/etudes-de-cas/kereis-formation/
+  - https://xerrone.github.io/portfolio-freelance-adrien-lesueur/etudes-de-cas/ecole-francaise/
+  - https://xerrone.github.io/portfolio-freelance-adrien-lesueur/etudes-de-cas/kampus-academy/
+  - https://xerrone.github.io/portfolio-freelance-adrien-lesueur/etudes-de-cas/methode-aristote/
+  - https://xerrone.github.io/portfolio-freelance-adrien-lesueur/etudes-de-cas/seira-formation/
+  - https://xerrone.github.io/portfolio-freelance-adrien-lesueur/etudes-de-cas/etablissements-renard/
