@@ -481,6 +481,7 @@
   .fcase:before{content:"";position:absolute;top:-120px;right:-120px;width:360px;height:360px;background:radial-gradient(circle, rgba(14,165,233,0.2), transparent 70%);pointer-events:none}
   .fcase-top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:20px}
   .fcase-labels{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+  @media (min-width:721px){ .fcase-labels{flex:1 1 0;min-width:0} }
   .fcase-labels .flab{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
   .fcase-labels .flab.featured{background:linear-gradient(180deg, #0ea5e9, #0369a1);color:#fff}
   .fcase-labels .flab.ind{background:rgba(14,165,233,0.1);color:var(--accent-deep);border:1px solid rgba(14,165,233,.2)}
@@ -856,6 +857,7 @@ var CLIENTS = [{
   logo: "renard"
 }, {
   n: "Kereis Formation",
+  url: "https://www.kereisformation.com/",
   logo: "kereis"
 }];
 
@@ -1171,10 +1173,11 @@ var I18N = {
         status: "Mission en cours · via Okuden",
         period: "Depuis novembre 2026",
         context: "Organisme de formation réglementaire (assurance, crédit) du groupe Kereis, clientèle B2B. Cadrage métier du déploiement Zoho CRM : définir ce que le CRM doit apporter, à qui et avec quels indicateurs, avant toute réalisation.",
-        problems: [],
-        objectives: [],
+        problems: ["Déploiement Zoho CRM à cadrer avant toute réalisation", "Besoins métier à recueillir auprès de la direction et de plusieurs équipes", "Site, Zoho, Argalis et Rise Up à articuler, avec des règles de donnée à définir", "Indicateurs de pilotage à définir"],
+        objectives: ["Définir ce que le CRM doit apporter", "Identifier à qui il s'adresse : direction, équipes métier", "Fixer les indicateurs de suivi", "Prioriser les chantiers avant le déploiement"],
+        resultsLabel: "Livrables",
         actions: ["Entretiens avec la direction, les équipes métier et la PO CRM ; entretiens experts avec les éditeurs Argalis et Rise Up", "Catalogue de cas d'usage priorisés : acquisition, marketing, fidélisation, automatisation, pilotage", "Cartographie des flux site / Zoho / Argalis / Rise Up et règles de gestion de la donnée", "KPI et maquettes de tableaux de bord (Zoho CRM, Zoho Analytics)", "Feuille de route par lots, ateliers de validation et COPIL"],
-        results: [],
+        results: ["Catalogue de cas d'usage priorisés", "Cartographie des flux et règles de gestion de la donnée", "KPI et maquettes de tableaux de bord", "Feuille de route par lots"],
         tools: ["Zoho CRM", "Zoho Analytics", "Notion", "Cadrage métier", "Ateliers", "Data & intégrations"]
       }, {
         industry: "Éducation en ligne",
@@ -1721,10 +1724,11 @@ var I18N = {
         status: "Ongoing engagement · via Okuden",
         period: "Since November 2026",
         context: "Regulatory training provider (insurance, credit) within the Kereis group, serving B2B clients. Business scoping of the Zoho CRM rollout: define what the CRM must deliver, for whom and with which KPIs, before any build.",
-        problems: [],
-        objectives: [],
+        problems: ["Zoho CRM rollout to scope before any build", "Business needs to gather from management and several teams", "Website, Zoho, Argalis and Rise Up to connect, with data rules to define", "Reporting KPIs to define"],
+        objectives: ["Define what the CRM must deliver", "Identify who it serves: management, business teams", "Set the tracking KPIs", "Prioritise workstreams before rollout"],
+        resultsLabel: "Deliverables",
         actions: ["Interviews with management, business teams and the CRM PO; expert interviews with software vendors Argalis and Rise Up", "Catalogue of prioritised use cases: acquisition, marketing, retention, automation, reporting", "Data-flow map website / Zoho / Argalis / Rise Up and data management rules", "KPIs and dashboard mock-ups (Zoho CRM, Zoho Analytics)", "Roadmap in phases, validation workshops and steering committee"],
-        results: [],
+        results: ["Catalogue of prioritised use cases", "Data-flow map and data management rules", "KPIs and dashboard mock-ups", "Roadmap in phases"],
         tools: ["Zoho CRM", "Zoho Analytics", "Notion", "Business scoping", "Workshops", "Data & integrations"]
       }, {
         industry: "Online Education",
