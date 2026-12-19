@@ -128,7 +128,12 @@
   .clients{padding:48px 0 24px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--navy-900)}
   .clients-head{text-align:center;margin-bottom:26px}
   .clients-head .k{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-400)}
-  .clients-head .h{font-family:var(--display);font-size:20px;color:var(--ink-100);margin:10px 0 0;font-weight:500;letter-spacing:-.01em}
+  .clients-count{display:inline-flex;align-items:center;gap:14px;margin:14px 0 4px}
+.clients-count-n{font-family:var(--display);font-size:clamp(48px,7vw,72px);line-height:1;font-weight:700;letter-spacing:-.04em;background:linear-gradient(180deg,#0ea5e9,#0369a1);-webkit-background-clip:text;background-clip:text;color:transparent}
+.clients-count-l{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:2px}
+.clients-count-l strong{font-family:var(--display);font-size:18px;font-weight:600;color:var(--ink-50);letter-spacing:-.01em}
+.clients-count-l span{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-400)}
+.clients-head .h{font-family:var(--display);font-size:20px;color:var(--ink-100);margin:10px 0 0;font-weight:500;letter-spacing:-.01em}
   .client-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
   @media (max-width:860px){ .client-strip{grid-template-columns:repeat(3,1fr)} }
   @media (max-width:520px){ .client-strip{grid-template-columns:repeat(2,1fr)} }
