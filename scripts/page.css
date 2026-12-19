@@ -1,0 +1,39 @@
+/* ——— pages services / études de cas (ajouté par scripts/build.js) ——— */
+.sp-nav{position:sticky;top:0;z-index:50;backdrop-filter:saturate(140%) blur(14px);-webkit-backdrop-filter:saturate(140%) blur(14px);background:rgba(255,255,255,0.85);border-bottom:1px solid var(--line)}
+.sp-nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+.sp-brand{display:flex;align-items:center;gap:10px;font-weight:600;color:var(--ink-50)}
+.sp-logo{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;background:linear-gradient(180deg,#0ea5e9,#0369a1);color:#fff;font-size:14px}
+.sp-muted{color:var(--ink-400);font-weight:400}
+.sp-links{display:flex;align-items:center;gap:20px;flex-wrap:wrap;font-size:14px;color:var(--ink-300)}
+.sp-links a:not(.btn):hover{color:var(--ink-50)}
+.sp-links .btn{color:#fff}
+.sp-main{position:relative;padding-top:28px;padding-bottom:40px}
+.sp-crumbs{display:flex;gap:8px;flex-wrap:wrap;font-family:var(--mono);font-size:11.5px;letter-spacing:.04em;color:var(--ink-400);margin-bottom:18px}
+.sp-crumbs a:hover{color:var(--accent-deep)}
+.sp-h1{font-size:clamp(30px,4.4vw,48px);line-height:1.08;letter-spacing:-.03em;color:var(--ink-50);max-width:900px;margin-bottom:22px}
+.sp-lead{font-size:17px;line-height:1.6;color:var(--ink-200);max-width:760px;margin:0 0 28px}
+.sp-case{margin-bottom:8px}
+.sp-case .company{margin-top:0}
+.sp-logo-img{height:64px;width:auto;max-width:180px;object-fit:contain;border-radius:6px;padding:4px 8px;background:#fff}
+.sp-h2{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-400);font-weight:500;margin:18px 0 0}
+.sp-blockh{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-400);margin:0 0 12px;display:flex;align-items:center;gap:8px;font-weight:500}
+.fblock.accent .sp-blockh{color:var(--accent-deep)}
+.sp-blockh .n{width:20px;height:20px;border-radius:50%;background:var(--navy-800);display:grid;place-items:center;font-family:var(--display);font-size:11px;color:var(--ink-200);font-weight:600}
+.fcase-tools h2.lbl{font-weight:500}
+.sp-out{margin:0;font-size:15px;line-height:1.6;color:var(--ink-100)}
+.sp-svc{margin-top:0}
+.sp-main section.sp-section{padding:0}
+.sp-section{margin-top:56px}
+.sp-section>h2{font-size:clamp(22px,2.6vw,28px);letter-spacing:-.02em;color:var(--ink-50);margin-bottom:16px}
+.sp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.sp-card{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid var(--line-strong);border-radius:16px;padding:18px 20px;box-shadow:0 1px 3px rgba(0,0,0,0.05);transition:border-color .25s,transform .25s,box-shadow .25s}
+.sp-card:hover{border-color:rgba(14,165,233,.35);transform:translateY(-2px);box-shadow:0 8px 24px rgba(14,165,233,.1)}
+.sp-card strong{font-family:var(--display);font-size:17px;color:var(--ink-50);font-weight:600}
+.sp-card span{font-size:14px;line-height:1.5;color:var(--ink-200)}
+.sp-card .sp-card-k,.sp-steps .sp-card-k{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-deep)}
+.sp-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.sp-steps li{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid var(--line-strong);border-radius:16px;padding:18px 20px}
+.sp-steps strong{font-family:var(--display);font-size:17px;color:var(--ink-50)}
+.sp-steps span{font-size:14px;line-height:1.5;color:var(--ink-200)}
+.sp-cta{margin-top:56px}
+@media (max-width:720px){ .sp-links{gap:14px} .sp-links .btn{display:none} }
